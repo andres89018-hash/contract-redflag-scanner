@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contract-redflag-scanner"
+version = "0.1.0"
+description = "Offline CLI that scans freelance and SMB contracts (ES/EN) for 6 critical red flags, computes a risk score, and builds an LLM audit prompt."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+authors = [{ name = "Andrés Valero" }]
+keywords = ["CONTRATO", "contract", "freelance", "risk", "cli", "audit"]
+dependencies = []
+
+[project.scripts]
+redflag = "redflag.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
